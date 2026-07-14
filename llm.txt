@@ -1,0 +1,44 @@
+# viturino-odonto — descrição do site
+
+Este projeto é um tema WordPress para um site institucional de uma clínica odontológica premium, voltado para a Dra. Eduarda Viturino. O foco do site é transmitir confiança, sofisticação e cuidado humanizado, com ênfase em odontologia estética, reabilitação e atendimento personalizado.
+
+## Objetivo do site
+- Apresentar a clínica e a profissional Dra. Eduarda Viturino.
+- Mostrar procedimentos odontológicos e tratamentos personalizados.
+- Gerar agendamentos por WhatsApp.
+- Reforçar a identidade da marca com uma linguagem acolhedora e elegante.
+
+## Público-alvo
+- Pacientes que buscam tratamentos estéticos e restauradores.
+- Pessoas interessadas em clareamento, próteses, facetas, canal, extrações, gengivoplastia e clínica geral.
+- Clientes de regiões como Palmares, Catende e Caruaru.
+
+## Estrutura principal do site
+A homepage é construída a partir de templates e partials do tema:
+- front-page.php: estrutura da página inicial.
+- template-parts/hero.php: seção hero com mensagem principal, chamada para ação e imagem.
+- template-parts/services.php: grid com os principais procedimentos.
+- template-parts/location.php: seção sobre a missão e atendimento humanizado.
+- template-parts/cta.php: bloco de agendamento com botões e localidades.
+
+## Conteúdo e branding
+- Texto principal: "Odontologia Estética e Reabilitadora".
+- Mensagem central: excelência clínica e estética para um sorriso radiante.
+- CTA principal: botão para agendar via WhatsApp.
+- Redes sociais destacadas: Instagram e WhatsApp.
+- Imagens e elementos visuais com foco em sofisticação e acolhimento.
+
+## Recursos técnicos
+- Tema WordPress baseado em Underscores.
+- Arquivos PHP para templates, partials e funções.
+- Estilos no arquivo style.css.
+- Scripts em assets/js/front-page.js e js/navigation.js.
+- Suporte a personalização via Customizer para título e texto do hero.
+
+## Arquivos importantes
+- functions.php: configuração do tema, menus, scripts e suporte a recursos do WordPress.
+- header.php e footer.php: estrutura global do site.
+- inc/customizer.php: opções de personalização da homepage.
+
+## Resumo para IA
+Este site é uma landing page institucional de uma clínica odontológica brasileira, com forte apelo visual, foco em conversão de agendamentos e mensagem de cuidado humanizado. A implementação é um tema WordPress simples, modular e orientado a página inicial, com conteúdo em português e elementos de branding voltados à estética e confiança.

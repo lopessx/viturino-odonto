@@ -1,0 +1,9 @@
+{
+  "name": "viturino-odonto-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Classic WordPress theme using plain PHP, CSS and JavaScript.",
+  "scripts": {
+    "test": "echo \"No build step required for this theme.\" && exit 0"
+  }
+}
